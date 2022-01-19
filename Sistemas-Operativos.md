@@ -4,3 +4,7 @@ Tenemos algunos de los más importantes con sus respectivas versiones desde su i
 **Windows**
 
 ![](https://i.ibb.co/CHWZPqc/1.png)
+
+**GNU/Linux Debian**
+
+![](https://i.ibb.co/DMN2JKn/2.png)
