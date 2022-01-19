@@ -1,1 +1,1 @@
-Welcome to the consulta01-2bim-josebenitez21 wiki!
+Bienvenido a mi Wiki sobre las versiones de Sistemas Operativos :))
