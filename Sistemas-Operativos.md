@@ -8,3 +8,8 @@ Tenemos algunos de los más importantes con sus respectivas versiones desde su i
 **GNU/Linux Debian**
 
 ![](https://i.ibb.co/DMN2JKn/2.png)
+
+**GNU/Linux Ubuntu**
+
+![](https://i.ibb.co/LQSVcQT/3.png)
+![](https://i.ibb.co/9pb81PY/4.png)
