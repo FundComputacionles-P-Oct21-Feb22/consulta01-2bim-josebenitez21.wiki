@@ -13,3 +13,12 @@ Tenemos algunos de los más importantes con sus respectivas versiones desde su i
 
 ![](https://i.ibb.co/LQSVcQT/3.png)
 ![](https://i.ibb.co/9pb81PY/4.png)
+
+**GNU/Linux Fedora**
+
+![](https://i.ibb.co/Phj7bj1/5.png)
+
+**MacOs**
+
+![](https://i.ibb.co/9vnDdSf/6.png)
+
